@@ -1,4 +1,9 @@
-"""Write the keys' one-sentence excuse to /output/entry.txt."""
+"""Write the keys' one-sentence excuse to /output/entry.txt.
+
+The keys plead innocent: they were only watching the groceries come in
+from the warm side of the coat pocket when the latch clicked, and in that
+moment they promoted themselves from tools to tenants.
+"""
 
 import os
 
